@@ -232,6 +232,7 @@ One app or system, plugged into any agent.
 - **[ArchimedesCrypto/fusion360-mcp-server](https://github.com/ArchimedesCrypto/fusion360-mcp-server)** `★ 83` · MCP server that connects AI agents to Autodesk Fusion 360.
 - **[after-effects-mcp](https://github.com/ishu86/after-effects-mcp)** `★ 49` · MCP server that lets AI assistants like Claude automate Adobe After Effects with 70+ tools.
 - **[elgato-mcp-server](https://github.com/elgatosf/elgato-mcp-server)** `★ 17` · Elgato's MCP server that automates Elgato apps from AI assistants.
+- **[Kunavo MCP](https://github.com/cooldk/kunavo-mcp)** · Local stdio tools for image, video and music generation with task polling and per-key usage; generation requires a Kunavo key and prepaid credit.
 
 ### Other models as tools
 
