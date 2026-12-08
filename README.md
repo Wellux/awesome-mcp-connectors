@@ -196,6 +196,7 @@ One app or system, plugged into any agent.
 - **[mcp-google-ads](https://github.com/FGRibreau/mcp-google-ads)** `★ 72` · MCP server for full Google Ads campaign management with safety guardrails.
 - **[mobbin-mcp-server](https://github.com/mobbin/mobbin-mcp-server)** `★ 70` · Exposes the Mobbin UI design library to agents through an MCP server.
 - **[clickup-mcp](https://github.com/hauptsacheNet/clickup-mcp)** `★ 49` · MCP server that gives agents access to ClickUp.
+- **[causaic](https://github.com/Justkog/causaic)** · The contributor MCP connector lets compatible agents find structured work opportunities and submit results to shared projects.
 
 ### Notes and knowledge servers
 
