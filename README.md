@@ -388,6 +388,7 @@ When there is no API, agents use the screen.
 - **[mobile-use](https://github.com/MadeAgents/mobile-use)** `★ 269` · Mobile GUI agent for Android phone automation with AndroidWorld and AndroidLab evaluation.
 - **[NeuralBridge_mcp](https://github.com/dondetir/NeuralBridge_mcp)** `★ 49` · MCP server that lets AI agents tap, swipe and fully control an Android phone.
 - **[PhoneUse](https://github.com/nidhoggfgg/PhoneUse)** `★ 15` · Lets an AI model operate a phone.
+- **[tumaloop](https://github.com/opfrags/tumaloop)** · Lets ChatGPT or Claude use a real iPhone over MCP, running multi-step taps, waits and reads in one call.
 
 <sub><a href="#contents">back to contents</a></sub>
 
