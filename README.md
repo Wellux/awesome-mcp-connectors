@@ -196,6 +196,7 @@ One app or system, plugged into any agent.
 - **[mcp-google-ads](https://github.com/FGRibreau/mcp-google-ads)** `★ 72` · MCP server for full Google Ads campaign management with safety guardrails.
 - **[mobbin-mcp-server](https://github.com/mobbin/mobbin-mcp-server)** `★ 70` · Exposes the Mobbin UI design library to agents through an MCP server.
 - **[clickup-mcp](https://github.com/hauptsacheNet/clickup-mcp)** `★ 49` · MCP server that gives agents access to ClickUp.
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) · MIT-licensed Streamable HTTP MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT risk checks with zero crypto-withdrawal endpoints.
 
 ### Notes and knowledge servers
 
