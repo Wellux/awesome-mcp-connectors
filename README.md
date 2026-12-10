@@ -126,6 +126,7 @@ The protocol, SDKs, gateways and directories.
 - **[mcp-installer](https://github.com/anaisbetts/mcp-installer)** `★ 1.5k` · MCP server that installs other MCP servers for you.
 - **[agentweave](https://github.com/sauravsingla/agentweave)** `★ 42` · Narrows the candidate tools and agents for MCP and A2A systems before the model call.
 - **[omnimcp](https://github.com/milkymap/omnimcp)** `★ 31` · Semantic router that discovers and runs tools across multiple MCP servers.
+- **[YPipe](https://github.com/iunera/ypipe)** · Self-hosted KnowledgePipe Context and MCP platform for multi-tenant RAG, knowledge graphs, and deterministic PII/secret redaction.
 
 ### Other agent protocols
 
